@@ -112,7 +112,7 @@ export function MemoryCards() {
   return (
     <section
       id="memories"
-      className="polka-white relative overflow-hidden bg-sky px-6 pt-14 pb-22 sm:px-10 sm:pt-18 sm:pb-24"
+      className="polka-white relative overflow-hidden bg-lavender px-6 pt-14 pb-22 sm:px-10 sm:pt-18 sm:pb-24"
     >
       <CloudDoodle className="pointer-events-none absolute top-10 left-4 hidden w-32 opacity-80 md:block" />
       <BoneDoodle className="pointer-events-none absolute top-12 right-8 hidden w-14 rotate-12 opacity-75 md:block" />
@@ -164,7 +164,7 @@ export function MemoryCards() {
       </div>
 
       <div className="absolute inset-x-0 bottom-0">
-        <ScallopEdge color="#FFDDE5" />
+        <ScallopEdge color="#D9EEFF" />
       </div>
     </section>
   )

@@ -309,7 +309,7 @@ export function TreatJar() {
       </div>
 
       <div className="absolute inset-x-0 bottom-0">
-        <ScallopEdge color="#D9EEFF" />
+        <ScallopEdge color="#E8DFFF" />
       </div>
     </section>
   )

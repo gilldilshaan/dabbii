@@ -38,12 +38,19 @@ const FEATURED_META: Record<
   string,
   { caption: string; note: string; objectPosition: string; tag: DabbiPhoto['tag']; label: string }
 > = {
+  '/images/dabbi-126.jpeg': {
+    caption: 'Little prince on his bench',
+    note: 'Both big black ears up, spotted paws crossed gracefully over the edge — pure Dabbi perfection.',
+    objectPosition: 'center 32%',
+    tag: 'portrait',
+    label: 'Hero portrait',
+  },
   '/images/dabbi-24.jpeg': {
     caption: 'Sunlit golden boy',
     note: 'His white coat with black spots, those big alert black ears, and the gentlest brown eyes soaking up the sunshine.',
     objectPosition: 'center 55%',
     tag: 'portrait',
-    label: 'Hero portrait',
+    label: 'Golden hour',
   },
   '/images/dabbi-30.jpeg': {
     caption: 'Twin with his spotted plushie',
@@ -51,6 +58,55 @@ const FEATURED_META: Record<
     objectPosition: 'center top',
     tag: 'portrait',
     label: 'Favourite',
+  },
+  '/images/dabbi-127.jpeg': {
+    caption: '3 years ago — little Dabbi!',
+    note: 'A throwback memory of our little boy peeking over the ledge with those giant ears.',
+    objectPosition: 'center 42%',
+    tag: 'moment',
+    label: 'Throwback',
+  },
+  '/images/dabbi-118.jpeg': {
+    caption: 'Coolest boy in blue shades',
+    note: 'Too cool for roti — Dabbu rocking his sunglasses like a tiny superstar.',
+    objectPosition: 'center 35%',
+    tag: 'moment',
+    label: 'Superstar',
+  },
+  '/images/dabbi-125.jpeg': {
+    caption: 'Floor naps & tightest hugs',
+    note: 'Sleeping peacefully tucked right inside Japji’s arm on the floor.',
+    objectPosition: 'center 42%',
+    tag: 'moment',
+    label: 'Pure love',
+  },
+  '/images/dabbi-110.jpeg': {
+    caption: 'Our framed family portrait',
+    note: 'Dabbi standing proudly right beside Japji in a real framed keepsake.',
+    objectPosition: 'center 35%',
+    tag: 'moment',
+    label: 'Family',
+  },
+  '/images/dabbi-104.jpeg': {
+    caption: 'The ultimate boop-able snoot!',
+    note: 'That unforgettable big nose and sweet amber-brown eyes saying hello up close.',
+    objectPosition: 'center 42%',
+    tag: 'detail',
+    label: 'Close-up',
+  },
+  '/images/dabbi-108.jpeg': {
+    caption: 'Safe right next to Japji',
+    note: '“He scared so he w me” — whenever he felt shy, he came straight to his safe place.',
+    objectPosition: 'center 32%',
+    tag: 'moment',
+    label: 'Safe place',
+  },
+  '/images/dabbi-100.jpeg': {
+    caption: 'Little printed Polaroid',
+    note: 'A tiny real printed keepsake surrounded by little paw prints and flowers.',
+    objectPosition: 'center 52%',
+    tag: 'detail',
+    label: 'Keepsake',
   },
   '/images/dabbi-01.jpeg': {
     caption: 'Forehead to forehead, forever',
@@ -101,13 +157,6 @@ const FEATURED_META: Record<
     tag: 'moment',
     label: 'Home',
   },
-  '/images/dabbi-02.jpeg': {
-    caption: 'The ultimate boop-able snoot!',
-    note: 'That unforgettable big nose and sweet brown eyes saying hello up close.',
-    objectPosition: 'center 40%',
-    tag: 'detail',
-    label: 'Cute close-up',
-  },
   '/images/dabbi-05.jpeg': {
     caption: 'Legs up, big happy grin',
     note: 'Zero dignity, 100% pure grass bliss and tiny teef.',
@@ -138,7 +187,7 @@ const CASUAL_CAPTIONS = [
 ]
 
 /**
- * All 98 unique real photographs from C:\Users\gilld\Music\Dabbi
+ * All unique real photographs from C:\Users\gilld\Music\Dabbi
  * (featured portraits curated first, exact duplicates automatically removed).
  */
 export const DABBI_PHOTOS: DabbiPhoto[] = ORDERED_IMAGES.map((src, index) => {
@@ -171,7 +220,9 @@ export const DABBI_PHOTOS: DabbiPhoto[] = ORDERED_IMAGES.map((src, index) => {
 })
 
 export const HERO_PHOTO: DabbiPhoto =
-  DABBI_PHOTOS.find((p) => p.src === '/images/dabbi-24.jpeg') ?? DABBI_PHOTOS[0]
+  DABBI_PHOTOS.find((p) => p.src === '/images/dabbi-126.jpeg') ??
+  DABBI_PHOTOS.find((p) => p.src === '/images/dabbi-24.jpeg') ??
+  DABBI_PHOTOS[0]
 
 export const MEET_PHOTO: DabbiPhoto =
   DABBI_PHOTOS.find((p) => p.src === '/images/dabbi-30.jpeg') ?? DABBI_PHOTOS[1] ?? DABBI_PHOTOS[0]
@@ -179,7 +230,7 @@ export const MEET_PHOTO: DabbiPhoto =
 export const CLOSING_PHOTO: DabbiPhoto =
   DABBI_PHOTOS.find((p) => p.src === '/images/dabbi-01.jpeg') ?? DABBI_PHOTOS[0]
 
-/** All 36 unique real videos from C:\Users\gilld\Music\Dabbi */
+/** All unique real videos from C:\Users\gilld\Music\Dabbi */
 export const DABBI_VIDEOS: DabbiVideo[] = DABBI_VIDEO_FILES.map((src, index) => ({
   id: `video-${index + 1}`,
   src,

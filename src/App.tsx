@@ -6,6 +6,8 @@ import { HeroSection } from './components/HeroSection'
 import { MeetDabbi } from './components/MeetDabbi'
 import { TreatJar } from './components/TreatJar'
 import { MemoryCards } from './components/MemoryCards'
+import { LittleDabbi } from './components/LittleDabbi'
+import { TogetherMoments } from './components/TogetherMoments'
 import { PhotoAlbum } from './components/PhotoAlbum'
 import { PersonalityQuiz } from './components/PersonalityQuiz'
 import { MidnightDoor } from './components/MidnightDoor'
@@ -28,6 +30,8 @@ export function App() {
             <MeetDabbi />
             <TreatJar />
             <MemoryCards />
+            <LittleDabbi />
+            <TogetherMoments />
             <PhotoAlbum />
             <PersonalityQuiz />
             <MidnightDoor />
