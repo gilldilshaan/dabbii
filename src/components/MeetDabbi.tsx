@@ -48,7 +48,7 @@ export function MeetDabbi() {
             <DabbiPhoto
               photo={secondPhoto}
               roundedClass="rounded-[1.1rem]"
-              className="aspect-[4/4.2] w-full"
+              className="aspect-[3/4] w-full"
             />
             <p className="mt-3.5 text-center font-hand text-[1.7rem] leading-none font-bold text-cocoa">
               {secondPhoto.caption}
@@ -57,7 +57,7 @@ export function MeetDabbi() {
 
           <div
             aria-hidden="true"
-            className="absolute -top-9 -right-3 hidden -rotate-6 flex-col items-center sm:flex lg:-right-8"
+            className="absolute -top-12 -right-2 hidden -rotate-6 flex-col items-center sm:flex lg:-right-8"
           >
             <span className="die-cut-sm rounded-full bg-butter px-3 py-0.5 font-hand text-xl font-bold text-cocoa">
               those big black ears!

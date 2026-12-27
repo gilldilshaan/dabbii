@@ -41,14 +41,14 @@ const FEATURED_META: Record<
   '/images/dabbi-24.jpeg': {
     caption: 'Sunlit golden boy',
     note: 'His white coat with black spots, those big alert black ears, and the gentlest brown eyes soaking up the sunshine.',
-    objectPosition: 'center 30%',
+    objectPosition: 'center 55%',
     tag: 'portrait',
     label: 'Hero portrait',
   },
   '/images/dabbi-30.jpeg': {
     caption: 'Twin with his spotted plushie',
     note: 'Soft morning light, amber eyes, and his tiny look-alike black-and-white stuffed toy right under his paws.',
-    objectPosition: 'center 28%',
+    objectPosition: 'center top',
     tag: 'portrait',
     label: 'Favourite',
   },
@@ -159,7 +159,12 @@ export const DABBI_PHOTOS: DabbiPhoto[] = ORDERED_IMAGES.map((src, index) => {
     objectPosition: meta?.objectPosition ?? 'center 38%',
     rotation: ROTATION_CYCLE[index % ROTATION_CYCLE.length],
     tapeColor: TAPE_CYCLE[index % TAPE_CYCLE.length],
-    aspect: index % 3 === 0 ? 'aspect-[4/4.5]' : 'aspect-[4/4.1]',
+    aspect:
+      src === '/images/dabbi-30.jpeg'
+        ? 'aspect-[3/4]'
+        : index % 3 === 0
+          ? 'aspect-[4/4.5]'
+          : 'aspect-[4/4.1]',
     dateHint: meta?.label ?? `Memory #${index + 1}`,
     featured: Boolean(meta),
   }
