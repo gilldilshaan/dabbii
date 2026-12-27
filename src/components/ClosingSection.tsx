@@ -92,6 +92,13 @@ export function ClosingSection() {
             <PawPrint className="h-7 w-7 text-pink-deep" />
           </p>
 
+          <div className="mt-4 flex justify-center">
+            <span className="die-cut-sm inline-flex items-center gap-2 rounded-full bg-cream/95 px-5 py-1.5 font-hand text-2xl leading-none font-bold text-cocoa">
+              <TinyHeartDoodle className="h-4 w-4" color="#F48CA8" filled />
+              Always remembered · 19 November 2026
+            </span>
+          </div>
+
           <div className="mt-5 flex justify-center">
             <DabbiMascot
               pose="hearts"
