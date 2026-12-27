@@ -1,0 +1,244 @@
+@import "tailwindcss";
+
+@theme {
+  --color-pink: #FFDDE5;
+  --color-pink-deep: #F49BB2;
+  --color-butter: #FFF0B5;
+  --color-butter-deep: #E5BF52;
+  --color-sky: #D9EEFF;
+  --color-sky-deep: #7DBAE8;
+  --color-lavender: #E8DFFF;
+  --color-lavender-deep: #A78FE8;
+  --color-mint: #DDF3E5;
+  --color-mint-deep: #72BC90;
+  --color-cream: #FFFAF0;
+  --color-cocoa: #59454A;
+  --color-cocoa-soft: #7A636A;
+  --color-twilight: #555294;
+  --color-twilight-deep: #3E3C73;
+
+  --font-display: "Fredoka", ui-rounded, system-ui, sans-serif;
+  --font-sans: "Nunito", ui-rounded, system-ui, sans-serif;
+  --font-hand: "Caveat", "Segoe Print", cursive;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-pink);
+    color: var(--color-cocoa);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--color-cream);
+    color: var(--color-cocoa);
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: var(--color-butter);
+    color: var(--color-cocoa);
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-lavender-deep);
+    outline-offset: 3px;
+    border-radius: 10px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+/* Soft storybook polka pattern */
+.polka-white {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.55) 2.5px, transparent 2.5px);
+  background-size: 28px 28px;
+}
+
+.polka-soft {
+  background-image: radial-gradient(rgba(89, 69, 74, 0.08) 2px, transparent 2px);
+  background-size: 24px 24px;
+}
+
+/* Collectible white-bordered die-cut sticker feel */
+.die-cut {
+  border: 5px solid #FFFFFF;
+  box-shadow:
+    0 6px 0 rgba(89, 69, 74, 0.11),
+    0 14px 28px -10px rgba(89, 69, 74, 0.22);
+}
+
+.die-cut-sm {
+  border: 3px solid #FFFFFF;
+  box-shadow:
+    0 4px 0 rgba(89, 69, 74, 0.11),
+    0 10px 20px -8px rgba(89, 69, 74, 0.18);
+}
+
+/* Cute Polaroid frame */
+.kawaii-polaroid {
+  background: #FFFFFF;
+  border: 3px solid rgba(89, 69, 74, 0.08);
+  box-shadow:
+    0 7px 0 rgba(89, 69, 74, 0.09),
+    0 18px 34px -12px rgba(89, 69, 74, 0.2);
+}
+
+/* Organic puffy blob frame for Dabbi's authentic photographs */
+.blob-frame {
+  border-radius: 56% 44% 52% 48% / 46% 54% 46% 54%;
+}
+
+.blob-frame-alt {
+  border-radius: 44% 56% 48% 52% / 54% 46% 52% 48%;
+}
+
+/* Chunky bouncy storybook buttons */
+.kawaii-btn {
+  border: 3px solid #FFFFFF;
+  box-shadow:
+    0 6px 0 rgba(89, 69, 74, 0.18),
+    0 14px 24px -10px rgba(89, 69, 74, 0.25);
+  transition:
+    transform 0.18s cubic-bezier(0.34, 1.56, 0.64, 1),
+    box-shadow 0.18s ease,
+    filter 0.18s ease;
+}
+
+.kawaii-btn:hover {
+  transform: translateY(-3px) scale(1.02);
+  box-shadow:
+    0 9px 0 rgba(89, 69, 74, 0.16),
+    0 18px 28px -10px rgba(89, 69, 74, 0.28);
+}
+
+.kawaii-btn:active {
+  transform: translateY(3px) scale(0.98);
+  box-shadow:
+    0 3px 0 rgba(89, 69, 74, 0.18),
+    0 8px 14px -6px rgba(89, 69, 74, 0.2);
+}
+
+/* Pastel washi tape */
+.kawaii-tape {
+  opacity: 0.92;
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(255, 255, 255, 0.32) 0px,
+    rgba(255, 255, 255, 0.32) 5px,
+    transparent 5px,
+    transparent 11px
+  );
+  box-shadow: 0 2px 6px rgba(89, 69, 74, 0.14);
+}
+
+/* Cute lined love-letter paper */
+.diary-paper {
+  background-color: #FFFFFF;
+  background-image:
+    linear-gradient(90deg, transparent 34px, rgba(244, 155, 178, 0.45) 34px, rgba(244, 155, 178, 0.45) 36px, transparent 36px),
+    repeating-linear-gradient(
+      180deg,
+      transparent 0px,
+      transparent 35px,
+      rgba(125, 186, 232, 0.26) 35px,
+      rgba(125, 186, 232, 0.26) 37px
+    );
+  box-shadow:
+    0 8px 0 rgba(89, 69, 74, 0.08),
+    0 22px 44px -16px rgba(89, 69, 74, 0.22);
+}
+
+/* 3D card flip helpers */
+.perspective-1000 {
+  perspective: 1100px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+}
+
+/* Playful airmail stripe border for envelope */
+.airmail-border {
+  background: repeating-linear-gradient(
+    -45deg,
+    #FFDDE5 0px,
+    #FFDDE5 14px,
+    #FFFFFF 14px,
+    #FFFFFF 24px,
+    #D9EEFF 24px,
+    #D9EEFF 38px,
+    #FFFFFF 38px,
+    #FFFFFF 48px
+  );
+}
+
+/* Puffy wax seal */
+.puffy-seal {
+  background: radial-gradient(circle at 30% 25%, #FFC4D3 0%, #F08DA6 62%, #D46C88 100%);
+  border: 3px solid #FFFFFF;
+  box-shadow:
+    inset 0 -3px 6px rgba(89, 69, 74, 0.18),
+    0 6px 14px rgba(89, 69, 74, 0.22);
+}
+
+/* Gentle float & wag animations */
+@keyframes float-cute {
+  0%, 100% { transform: translateY(0px) rotate(var(--r, 0deg)); }
+  50% { transform: translateY(-9px) rotate(var(--r, 0deg)); }
+}
+
+@keyframes wag-cute {
+  0%, 100% { transform: rotate(0deg); }
+  20% { transform: rotate(-12deg); }
+  45% { transform: rotate(12deg); }
+  70% { transform: rotate(-7deg); }
+  88% { transform: rotate(6deg); }
+}
+
+.float-cute {
+  animation: float-cute 4.6s ease-in-out infinite;
+}
+
+.hover-wag:hover {
+  animation: wag-cute 0.6s ease-in-out;
+}
+
+/* Cute scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FFFAF0;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #F4B9C8;
+  border-radius: 999px;
+  border: 2px solid #FFFAF0;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #E896AC;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .float-cute,
+  .hover-wag:hover {
+    animation: none;
+  }
+}
