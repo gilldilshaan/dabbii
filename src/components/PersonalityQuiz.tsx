@@ -60,7 +60,7 @@ export function PersonalityQuiz() {
   const resultCopy =
     score === DABBI_QUIZ.length
       ? {
-          badge: `${score}/${DABBI_QUIZ.length} · Certified Favourite Human!`,
+          badge: `${score}/${DABBI_QUIZ.length} · Certified Japji Score!`,
           title: 'You know Dabbi by heart!',
           text: 'Chicken, bread, sweets & sunny neenis approved. Roti rejected, Mumma stared at, Papa greeted, rug respected, door opened. Dabbi is wagging with pure pride!',
         }

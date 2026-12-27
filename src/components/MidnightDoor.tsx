@@ -76,8 +76,8 @@ export function MidnightDoor() {
               adventure waiting outside.
             </p>
             <p>
-              A little whining in his owner&apos;s room, a tiny hopeful stare,
-              and one very clear message:
+              A little whining in Japji&apos;s room, a tiny hopeful stare, and
+              one very clear message:
             </p>
           </div>
 

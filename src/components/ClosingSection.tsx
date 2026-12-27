@@ -120,7 +120,7 @@ export function ClosingSection() {
           </button>
 
           <p className="flex items-center gap-1.5 text-xs font-extrabold text-cocoa-soft">
-            <span>Made with all our love for Dabbi&apos;s favourite human</span>
+            <span>Made with all our love for Japji, Dabbi&apos;s favourite human</span>
             <TinyHeartDoodle className="h-3.5 w-3.5" color="#F48CA8" filled />
           </p>
         </div>

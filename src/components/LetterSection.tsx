@@ -67,11 +67,11 @@ export function LetterSection() {
                       <PawPrint className="h-8 w-8 text-white" />
                     </div>
 
-                    <p className="relative z-10 mt-5 font-hand text-3xl leading-none font-bold text-cocoa">
-                      For Dabbi&apos;s favourite human
+                    <p className="relative z-10 mt-5 font-hand text-4xl leading-none font-bold text-cocoa">
+                      For Japji
                     </p>
                     <p className="relative z-10 mt-1.5 text-xs font-extrabold text-cocoa-soft">
-                      Tap to open your love letter
+                      Dabbi&apos;s favourite human · Tap to open your letter
                     </p>
 
                     <span className="kawaii-btn relative z-10 mt-5 inline-flex items-center gap-2 rounded-full bg-[#F48CA8] px-6 py-3 font-display text-base font-semibold text-white">
@@ -98,7 +98,7 @@ export function LetterSection() {
                 </div>
 
                 <p className="font-hand text-3xl font-bold text-cocoa sm:text-4xl">
-                  My dearest favourite human,
+                  My dearest Japji,
                 </p>
 
                 <div className="mt-4 space-y-4 font-sans text-[1.03rem] font-semibold leading-[1.85] text-cocoa/90 sm:text-[1.08rem]">

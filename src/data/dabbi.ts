@@ -54,13 +54,13 @@ const FEATURED_META: Record<
   },
   '/images/dabbi-01.jpeg': {
     caption: 'Forehead to forehead, forever',
-    note: 'His favourite place wasn’t just a room — it was right beside his favourite human, holding her hand.',
+    note: 'His favourite place wasn’t just a room — it was right beside Japji, holding her hand.',
     objectPosition: 'center 42%',
     tag: 'moment',
     label: 'Pure love',
   },
   '/images/dabbi-40.jpeg': {
-    caption: 'Quiet afternoon together',
+    caption: 'Quiet afternoon with Japji',
     note: 'Sitting calmly beside his favourite human, ears up, heart full.',
     objectPosition: 'center 40%',
     tag: 'moment',
@@ -191,6 +191,7 @@ export const DABBI_VIDEOS: DabbiVideo[] = DABBI_VIDEO_FILES.map((src, index) => 
 
 export const DABBI_ID_TRAITS = [
   { label: 'Also called', value: 'Dabbu (especially when Papa arrived!)' },
+  { label: 'Favourite human', value: 'Japji — always & forever' },
   { label: 'Coat', value: 'White with black spots' },
   { label: 'Signature ears', value: 'Large & unmistakably black' },
   { label: 'Eye patch', value: 'One prominent black patch' },
@@ -332,9 +333,9 @@ export const DABBI_MEMORIES: MemoryCardItem[] = [
   {
     id: 'favourite-human',
     title: 'HIS FAVOURITE HUMAN',
-    quote: 'His favourite person in the whole wide world.',
+    quote: 'Japji — his favourite person in the whole wide world.',
     backNote:
-      'He might have loved sneaking outside to explore, yet his heart always knew exactly who it belonged to. She was his home.',
+      'He might have loved sneaking outside to explore, yet his heart always knew exactly who it belonged to. Japji was his home.',
     icon: 'heart',
     tint: 'blush',
     tape: 'blush',
@@ -523,14 +524,14 @@ export const DABBI_QUIZ: QuizQuestion[] = [
     options: [
       { id: 'a', text: 'The neighbour’s bicycle' },
       { id: 'b', text: 'Whoever dropped the most rotis' },
-      { id: 'c', text: 'His owner — his favourite person in the world' },
+      { id: 'c', text: 'Japji — his favourite person in the world' },
       { id: 'd', text: 'The guy who paints the street signs' },
     ],
     correctId: 'c',
     correctFeedback:
-      'Always and without question — she was his safe place and his home.',
+      'Always and without question — Japji was his safe place and his home.',
     wrongFeedback:
-      'Trick question, honestly — there was only ever one winner: his owner, his favourite human.',
+      'Trick question, honestly — there was only ever one winner: Japji, his favourite human.',
   },
 ]
 
@@ -556,7 +557,7 @@ export const DABBI_MOMENTS: { text: string; tag: string; tint: 'blush' | 'sage' 
     tint: 'lavender',
   },
   {
-    text: 'His favourite human will always have a special place in his story.',
+    text: 'Japji will always have the biggest, safest place in his story.',
     tag: 'Always true',
     tint: 'blush',
   },

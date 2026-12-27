@@ -87,9 +87,10 @@ export function MeetDabbi() {
           </h2>
 
           <p className="mt-4 max-w-xl text-lg font-semibold leading-relaxed text-cocoa/88 sm:text-[1.2rem]">
-            His favourite place wasn&apos;t just a room. It was wherever his
-            favourite human was — with big ears, a curious nose, strong food
-            opinions and the softest little heart.
+            His favourite place wasn&apos;t just a room. It was wherever{' '}
+            <span className="font-extrabold text-[#D8698A]">Japji</span> was —
+            with big ears, a curious nose, strong food opinions and the softest
+            little heart.
           </p>
 
           {/* Cute clickable illustrated Dabbi curled on his favourite rug */}
