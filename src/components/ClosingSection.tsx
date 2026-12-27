@@ -95,7 +95,7 @@ export function ClosingSection() {
           <div className="mt-4 flex justify-center">
             <span className="die-cut-sm inline-flex items-center gap-2 rounded-full bg-cream/95 px-5 py-1.5 font-hand text-2xl leading-none font-bold text-cocoa">
               <TinyHeartDoodle className="h-4 w-4" color="#F48CA8" filled />
-              Always remembered · 19 November 2026
+              Always remembered · 18 November 2026
             </span>
           </div>
 
