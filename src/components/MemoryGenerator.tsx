@@ -111,7 +111,7 @@ export function MemoryGenerator() {
       </div>
 
       <div className="absolute inset-x-0 bottom-0">
-        <ScallopEdge color="#FFDDE5" />
+        <ScallopEdge color="#DDF3E5" />
       </div>
     </section>
   )

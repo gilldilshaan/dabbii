@@ -38,6 +38,13 @@ const FEATURED_META: Record<
   string,
   { caption: string; note: string; objectPosition: string; tag: DabbiPhoto['tag']; label: string }
 > = {
+  '/images/dabbi-128.jpeg': {
+    caption: 'Baby Dabbi in the flowers',
+    note: 'Look at those giant bunny-sized black ears, chunky spotted puppy paws, and the happiest pink tongue in the garden!',
+    objectPosition: 'center top',
+    tag: 'portrait',
+    label: 'Baby Dabbi',
+  },
   '/images/dabbi-126.jpeg': {
     caption: 'Little prince on his bench',
     note: 'Both big black ears up, spotted paws crossed gracefully over the edge — pure Dabbi perfection.',
@@ -209,7 +216,7 @@ export const DABBI_PHOTOS: DabbiPhoto[] = ORDERED_IMAGES.map((src, index) => {
     rotation: ROTATION_CYCLE[index % ROTATION_CYCLE.length],
     tapeColor: TAPE_CYCLE[index % TAPE_CYCLE.length],
     aspect:
-      src === '/images/dabbi-30.jpeg'
+      src === '/images/dabbi-30.jpeg' || src === '/images/dabbi-128.jpeg'
         ? 'aspect-[3/4]'
         : index % 3 === 0
           ? 'aspect-[4/4.5]'

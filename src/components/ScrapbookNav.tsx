@@ -6,12 +6,12 @@ const NAV_ITEMS = [
   { href: '#meet-dabbi', label: 'Meet' },
   { href: '#treats', label: 'Treats' },
   { href: '#memories', label: 'Habits' },
-  { href: '#throwback', label: 'Throwback' },
-  { href: '#together', label: 'Together' },
+  { href: '#daily-life', label: 'Day' },
+  { href: '#baby-dabbi', label: 'Puppy' },
   { href: '#album', label: 'Album' },
   { href: '#quiz', label: 'Quiz' },
   { href: '#midnight', label: 'Door' },
-  { href: '#letter', label: 'Letter' },
+  { href: '#wish-jar', label: 'Jar' },
 ]
 
 export function ScrapbookNav() {

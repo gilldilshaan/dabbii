@@ -148,7 +148,7 @@ export function TogetherMoments() {
       </div>
 
       <div className="absolute inset-x-0 bottom-0">
-        <ScallopEdge color="#FFDDE5" />
+        <ScallopEdge color="#FFF0B5" />
       </div>
     </section>
   )

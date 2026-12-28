@@ -7,12 +7,15 @@ import { MeetDabbi } from './components/MeetDabbi'
 import { TreatJar } from './components/TreatJar'
 import { MemoryCards } from './components/MemoryCards'
 import { LittleDabbi } from './components/LittleDabbi'
+import { DayInTheLife } from './components/DayInTheLife'
 import { TogetherMoments } from './components/TogetherMoments'
+import { BabyDabbiSpotlight } from './components/BabyDabbiSpotlight'
 import { PhotoAlbum } from './components/PhotoAlbum'
 import { PersonalityQuiz } from './components/PersonalityQuiz'
 import { MidnightDoor } from './components/MidnightDoor'
 import { LetterSection } from './components/LetterSection'
 import { MemoryGenerator } from './components/MemoryGenerator'
+import { DabbiWishJar } from './components/DabbiWishJar'
 import { ClosingSection } from './components/ClosingSection'
 import { PhotoTray } from './components/PhotoTray'
 import { SurpriseToast } from './components/SurpriseToast'
@@ -31,12 +34,15 @@ export function App() {
             <TreatJar />
             <MemoryCards />
             <LittleDabbi />
+            <DayInTheLife />
             <TogetherMoments />
+            <BabyDabbiSpotlight />
             <PhotoAlbum />
             <PersonalityQuiz />
             <MidnightDoor />
             <LetterSection />
             <MemoryGenerator />
+            <DabbiWishJar />
           </main>
 
           <ClosingSection />

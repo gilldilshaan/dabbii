@@ -1,4 +1,4 @@
-// Auto-generated from C:\Users\gilld\Music\Dabbi (exact duplicates removed)
+// Auto-generated from C:\Users\gilld\Music\Dabbi + C:\Users\gilld\Music\NEW (exact duplicates removed)
 export const DABBI_IMAGE_FILES: string[] = [
   "/images/dabbi-01.jpeg",
   "/images/dabbi-02.jpeg",
@@ -126,7 +126,8 @@ export const DABBI_IMAGE_FILES: string[] = [
   "/images/dabbi-124.jpeg",
   "/images/dabbi-125.jpeg",
   "/images/dabbi-126.jpeg",
-  "/images/dabbi-127.jpeg"
+  "/images/dabbi-127.jpeg",
+  "/images/dabbi-128.jpeg"
 ]
 
 export const DABBI_VIDEO_FILES: string[] = [
@@ -178,5 +179,8 @@ export const DABBI_VIDEO_FILES: string[] = [
   "/videos/dabbi-v46.mp4",
   "/videos/dabbi-v47.mp4",
   "/videos/dabbi-v48.mp4",
-  "/videos/dabbi-v49.mp4"
+  "/videos/dabbi-v49.mp4",
+  "/videos/dabbi-v50.mp4",
+  "/videos/dabbi-v51.mp4",
+  "/videos/dabbi-v52.mp4"
 ]

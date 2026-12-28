@@ -171,7 +171,7 @@ export function LittleDabbi() {
       </div>
 
       <div className="absolute inset-x-0 bottom-0">
-        <ScallopEdge color="#FFFAF0" />
+        <ScallopEdge color="#FFDDE5" />
       </div>
     </section>
   )
