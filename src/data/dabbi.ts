@@ -38,6 +38,27 @@ const FEATURED_META: Record<
   string,
   { caption: string; note: string; objectPosition: string; tag: DabbiPhoto['tag']; label: string }
 > = {
+  '/images/dabbi-135.jpeg': {
+    caption: 'Safe inside Japji’s arms',
+    note: 'Japji smiling warmly with both arms wrapped around her little boy and Dabbi right beside her.',
+    objectPosition: 'center 30%',
+    tag: 'moment',
+    label: 'Pure love',
+  },
+  '/images/dabbi-131.jpeg': {
+    caption: 'Hanging out with the whole gang',
+    note: 'Dabbi claiming the white coffee table like the boss right in front of Japji and the kids.',
+    objectPosition: 'center 38%',
+    tag: 'moment',
+    label: 'Family',
+  },
+  '/images/dabbi-129.jpeg': {
+    caption: 'Courtyard buddy & red blooms',
+    note: 'Mid-wag tail on a breezy evening stroll beside the little one in the blue jacket.',
+    objectPosition: 'center 42%',
+    tag: 'moment',
+    label: 'Sweet day',
+  },
   '/images/dabbi-128.jpeg': {
     caption: 'Baby Dabbi in the flowers',
     note: 'Look at those giant bunny-sized black ears, chunky spotted puppy paws, and the happiest pink tongue in the garden!',

@@ -10,6 +10,7 @@ import { LittleDabbi } from './components/LittleDabbi'
 import { DayInTheLife } from './components/DayInTheLife'
 import { TogetherMoments } from './components/TogetherMoments'
 import { BabyDabbiSpotlight } from './components/BabyDabbiSpotlight'
+import { DabbiStories } from './components/DabbiStories'
 import { PhotoAlbum } from './components/PhotoAlbum'
 import { PersonalityQuiz } from './components/PersonalityQuiz'
 import { MidnightDoor } from './components/MidnightDoor'
@@ -37,6 +38,7 @@ export function App() {
             <DayInTheLife />
             <TogetherMoments />
             <BabyDabbiSpotlight />
+            <DabbiStories />
             <PhotoAlbum />
             <PersonalityQuiz />
             <MidnightDoor />

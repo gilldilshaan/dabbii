@@ -127,7 +127,14 @@ export const DABBI_IMAGE_FILES: string[] = [
   "/images/dabbi-125.jpeg",
   "/images/dabbi-126.jpeg",
   "/images/dabbi-127.jpeg",
-  "/images/dabbi-128.jpeg"
+  "/images/dabbi-128.jpeg",
+  "/images/dabbi-129.jpeg",
+  "/images/dabbi-130.jpeg",
+  "/images/dabbi-131.jpeg",
+  "/images/dabbi-132.jpeg",
+  "/images/dabbi-133.jpeg",
+  "/images/dabbi-134.jpeg",
+  "/images/dabbi-135.jpeg"
 ]
 
 export const DABBI_VIDEO_FILES: string[] = [
@@ -182,5 +189,8 @@ export const DABBI_VIDEO_FILES: string[] = [
   "/videos/dabbi-v49.mp4",
   "/videos/dabbi-v50.mp4",
   "/videos/dabbi-v51.mp4",
-  "/videos/dabbi-v52.mp4"
+  "/videos/dabbi-v52.mp4",
+  "/videos/dabbi-v53.mp4",
+  "/videos/dabbi-v54.mp4",
+  "/videos/dabbi-v55.mp4"
 ]

@@ -8,9 +8,9 @@ const NAV_ITEMS = [
   { href: '#memories', label: 'Habits' },
   { href: '#daily-life', label: 'Day' },
   { href: '#baby-dabbi', label: 'Puppy' },
+  { href: '#stories', label: 'Stories' },
   { href: '#album', label: 'Album' },
   { href: '#quiz', label: 'Quiz' },
-  { href: '#midnight', label: 'Door' },
   { href: '#wish-jar', label: 'Jar' },
 ]
 

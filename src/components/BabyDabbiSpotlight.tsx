@@ -188,7 +188,7 @@ export function BabyDabbiSpotlight() {
             <div className="mt-6 flex items-center gap-2 rounded-2xl border-2 border-dashed border-cocoa/18 bg-white/75 px-4 py-3 text-sm font-bold text-cocoa">
               <PawPrint className="h-4 w-4 shrink-0 text-pink-deep" />
               <span>
-                All 128 photos &amp; 52 videos are waiting in the album right below!
+                All 135 photos &amp; 55 videos are waiting in the album right below!
               </span>
             </div>
           </div>
@@ -240,7 +240,7 @@ export function BabyDabbiSpotlight() {
       </AnimatePresence>
 
       <div className="absolute inset-x-0 bottom-0">
-        <ScallopEdge color="#FFDDE5" />
+        <ScallopEdge color="#E8DFFF" />
       </div>
     </section>
   )

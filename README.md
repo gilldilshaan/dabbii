@@ -21,8 +21,9 @@ Every section has its own soft pastel storybook world connected by scalloped pap
 | **Growing Up Adorable (Throwback)** | Sky-blue scrapbook highlights featuring younger throwback Dabbi, blue aviator sunglasses, curtain hide-and-seek, his boop-able snoot, courtyard milk break, and *"He scared so he w me"*. |
 | **A Day in Dabbi's Life** | Pink storybook timeline tracing Dabbi's real daily routine — morning sunbeam *neeni*, lunch kitchen stare at Mumma, rug patrol, bath truce → *mitti*, *"Dabbu, papa aa gaye!"*, and midnight doorbell. |
 | **Japji, Dabbi & Family** | Cream keepsake gallery celebrating the framed family portrait, floor naps and hugs, head pats by the gate, and warm family evenings together. |
-| **Baby Dabbi & New Little Clips** | Butter-yellow floral storybook spotlight featuring baby puppy Dabbi (`dabbi-128.jpeg`) surrounded by orange blossoms alongside 3 newly added playable video clips (`dabbi-v50`–`v52`). |
-| **Photo & Video Album** | Baby-pink hanging clothesline Polaroid gallery holding **128 unique real photos** and **52 unique real videos** with **Favourites**, **All photos**, and **Videos** tabs, progressive loading, and a full-screen keyboard-accessible photo & video lightbox (`←`, `→`, `Escape`). |
+| **Baby Dabbi & New Little Clips** | Butter-yellow floral storybook spotlight featuring baby puppy Dabbi (`dabbi-128.jpeg`) surrounded by orange blossoms alongside playable video clips (`dabbi-v50`–`v52`). |
+| **Dabbi's Stories** | Interactive lavender 6-chapter illustrated storybook covering everything we know about Dabbi (*The Flower-Garden Puppy*, *The Great Roti Refusal*, *The Sunbeam & Neeni Club*, *The Bath-Time Great Escape*, *"Dabbu, Papa Aa Gaye!"*, and *Always Beside Japji*) plus the 3 newest video clips (`dabbi-v53`–`v55`). |
+| **Photo & Video Album** | Baby-pink hanging clothesline Polaroid gallery holding **135 unique real photos** and **55 unique real videos** with **Favourites**, **All photos**, and **Videos** tabs, progressive loading, and a full-screen keyboard-accessible photo & video lightbox (`←`, `→`, `Escape`). |
 | **How Well Do You REALLY Know Dabbi?** | Playful 10-question pastel puppy personality quiz with paw progress dots, instant feedback, confetti celebration, and a `Certified Japji Score!`. |
 | **Midnight Adventures** | Dreamy lavender-periwinkle twilight illustration with crescent moon, twinkling stars, and an interactive 3D swinging door that opens onto a moonlit garden with animated paw prints. |
 | **If Dabbi Could Tell You One More Thing…** | Cream airmail envelope addressed **"For Japji"** with a puffy paw wax seal that opens into a tender, lined diary letter signed *Dabbi (Dabbu)*. |
@@ -42,14 +43,14 @@ Every section has its own soft pastel storybook world connected by scalloped pap
 
 ## 📸 Media Archive
 
-- **128 unique real photographs** in `public/images/` (MD5-deduplicated)
-- **52 unique real videos** in `public/videos/` (MD5-deduplicated, optimized with `ffmpeg` to max 720p H.264 + `+faststart` for fast mobile streaming)
+- **135 unique real photographs** in `public/images/` (MD5-deduplicated)
+- **55 unique real videos** in `public/videos/` (MD5-deduplicated, optimized with `ffmpeg` to max 720p H.264 + `+faststart` for fast mobile streaming)
 - Auto-registered in [`src/data/dabbiMedia.ts`](src/data/dabbiMedia.ts)
 
 ### Adding More Photos or Videos Later
 
-1. Drop new images into `public/images/` (e.g. `dabbi-129.jpeg`) or videos into `public/videos/` (e.g. `dabbi-v53.mp4`).
-2. Add the path (`"/images/dabbi-129.jpeg"` or `"/videos/dabbi-v53.mp4"`) to `DABBI_IMAGE_FILES` or `DABBI_VIDEO_FILES` in [`src/data/dabbiMedia.ts`](src/data/dabbiMedia.ts).
+1. Drop new images into `public/images/` (e.g. `dabbi-136.jpeg`) or videos into `public/videos/` (e.g. `dabbi-v56.mp4`).
+2. Add the path (`"/images/dabbi-136.jpeg"` or `"/videos/dabbi-v56.mp4"`) to `DABBI_IMAGE_FILES` or `DABBI_VIDEO_FILES` in [`src/data/dabbiMedia.ts`](src/data/dabbiMedia.ts).
 3. Run `npm run build` — they automatically appear in the album and lightbox.
 
 You can also click **Photos** in the bottom-right corner of the live website to preview local files right in the browser before committing them.
