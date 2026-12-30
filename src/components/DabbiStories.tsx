@@ -164,6 +164,12 @@ const LATEST_CLIPS = [
     rot: -1.8,
     tape: 'blush' as const,
   },
+  {
+    src: '/videos/dabbi-v58.mp4',
+    title: 'Fresh clip VI',
+    rot: 1.5,
+    tape: 'sage' as const,
+  },
 ]
 
 export function DabbiStories() {
@@ -321,12 +327,12 @@ export function DabbiStories() {
           </AnimatePresence>
         </div>
 
-        {/* 5 newest video clips */}
+        {/* 6 newest video clips */}
         <div className="mt-12">
           <p className="text-center font-hand text-3xl font-bold text-cocoa">
-            Plus 5 brand-new video memories just added!
+            Plus 6 brand-new video memories just added!
           </p>
-          <div className="mt-5 flex flex-wrap justify-center gap-5">
+          <div className="mt-5 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {LATEST_CLIPS.map((clip) => (
               <motion.figure
                 key={clip.src}
@@ -335,7 +341,7 @@ export function DabbiStories() {
                 whileHover={{ rotate: 0, y: -5, scale: 1.03 }}
                 viewport={{ once: true, amount: 0.15 }}
                 transition={{ duration: 0.38 }}
-                className="group relative w-full max-w-[220px] sm:w-[190px]"
+                className="group relative mx-auto w-full max-w-[260px]"
               >
                 <WashiTape
                   color={clip.tape}
