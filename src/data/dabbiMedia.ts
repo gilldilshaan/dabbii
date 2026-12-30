@@ -193,5 +193,6 @@ export const DABBI_VIDEO_FILES: string[] = [
   "/videos/dabbi-v53.mp4",
   "/videos/dabbi-v54.mp4",
   "/videos/dabbi-v55.mp4",
-  "/videos/dabbi-v56.mp4"
+  "/videos/dabbi-v56.mp4",
+  "/videos/dabbi-v57.mp4"
 ]
