@@ -152,6 +152,12 @@ const LATEST_CLIPS = [
     rot: -1.5,
     tape: 'peach' as const,
   },
+  {
+    src: '/videos/dabbi-v56.mp4',
+    title: 'Fresh clip IV',
+    rot: 1.6,
+    tape: 'lavender' as const,
+  },
 ]
 
 export function DabbiStories() {
@@ -309,12 +315,12 @@ export function DabbiStories() {
           </AnimatePresence>
         </div>
 
-        {/* 3 newest video clips from C:\Users\gilld\Music\NEW */}
+        {/* 4 newest video clips */}
         <div className="mt-12">
           <p className="text-center font-hand text-3xl font-bold text-cocoa">
-            Plus 3 brand-new video memories just added!
+            Plus 4 brand-new video memories just added!
           </p>
-          <div className="mt-5 grid grid-cols-1 gap-6 sm:grid-cols-3">
+          <div className="mt-5 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {LATEST_CLIPS.map((clip) => (
               <motion.figure
                 key={clip.src}
